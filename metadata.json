@@ -1,0 +1,6 @@
+{
+  "name": "MentorApp",
+  "description": "Plataforma de mentoría personalizada en desarrollo de software con profesores de IA especializados por lenguaje, proyectos reales y niveles desde básico hasta avanzado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
